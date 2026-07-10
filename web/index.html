@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI PM Career Copilot 🍄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- 飘动的云 -->
+<div class="clouds"><span>☁️</span><span>☁️</span><span>☁️</span></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="mario">🍄</div>
+    <h1 class="title-en">AI PM<br>CAREER COPILOT</h1>
+    <p class="tagline">看懂岗位，看见未来</p>
+    <div class="coins">
+      <div class="coin-block"><span class="num" data-count="428">0</span><small>份真实 JD</small></div>
+      <div class="coin-block"><span class="num" data-count="23">0</span><small>家公司</small></div>
+      <div class="coin-block"><span class="num" data-count="112">0</span><small>个 1-3年 AI岗</small></div>
+    </div>
+    <a href="#w1" class="start-btn">▶ START</a>
+  </div>
+</header>
+
+<main>
+  <!-- WORLD 1-1 能力全景 -->
+  <section id="w1" class="world">
+    <div class="world-tag">WORLD 1-1</div>
+    <h2>市场要什么「金币」🪙</h2>
+    <p class="lead">把 428 份 AI PM JD 抽成统一技能，看市场最看重哪些能力。<br><b>AI PM 本质仍是 PM</b>：跨职能、产品战略、用户研究碾压一切 AI 技能。</p>
+    <div id="chart-panorama" class="chart"></div>
+  </section>
+
+  <!-- WORLD 1-2 国内 vs 海外 -->
+  <section class="world alt">
+    <div class="world-tag">WORLD 1-2</div>
+    <h2>国内 🀄 vs 海外 🌎 ——要的不是一种人</h2>
+    <p class="lead">同一套技能表，两边需求分野明显。这是全场最硬的洞察。</p>
+    <div class="vs-cards">
+      <div class="vs-card cn"><h3>🀄 国内 = 懂模型的产品人</h3><ul id="vs-cn"></ul></div>
+      <div class="vs-card ov"><h3>🌎 海外 = 会协作商业化的产品人</h3><ul id="vs-ov"></ul></div>
+    </div>
+    <div id="chart-vs" class="chart"></div>
+  </section>
+
+  <!-- WORLD 1-3 趋势 -->
+  <section class="world">
+    <div class="world-tag">WORLD 1-3</div>
+    <h2>吃到「蘑菇」的能力 🍄 ——什么在升温</h2>
+    <p class="lead">仅取最近 12 个月首发的岗位（剔除常开老岗），避免趋势被污染。</p>
+    <div class="trend-cols">
+      <div class="trend-box up"><h3>🍄 升温 ▲</h3><ul id="risers"></ul></div>
+      <div class="trend-box down"><h3>🕳️ 降温 ▼</h3><ul id="fallers"></ul></div>
+    </div>
+    <div id="chart-trend" class="chart"></div>
+  </section>
+
+  <!-- WORLD 1-4 岗位榜 -->
+  <section class="world alt">
+    <div class="world-tag">WORLD 1-4</div>
+    <h2>关卡地图 🗺️ ——112 个 1-3年 AI PM 岗</h2>
+    <div class="filters">
+      <select id="f-company"></select>
+      <select id="f-years"></select>
+      <select id="f-city"></select>
+      <span id="job-count" class="pill"></span>
+    </div>
+    <div id="job-list" class="job-list"></div>
+  </section>
+
+  <!-- WORLD 1-5 匹配 -->
+  <section class="world">
+    <div class="world-tag">WORLD 1-5</div>
+    <h2>顶开「❓砖块」——测测你的匹配 🎮</h2>
+    <p class="lead">贴上你的简历/背景，看你的技能雷达、最该投哪几家、还缺什么。<br><small>⚠️ 数据仅用于本次分析、不存储。默认展示的是示例人物。</small></p>
+    <div class="match-input">
+      <textarea id="resume" placeholder="把你的简历或背景粘到这里（做过什么项目、用过什么工具、几年经验…）"></textarea>
+      <button id="run-match" class="qblock">❓ 顶砖块！开始分析</button>
+    </div>
+    <div id="match-result">
+      <div class="persona-tag" id="persona"></div>
+      <div class="match-grid">
+        <div class="match-col"><h3>你的技能雷达</h3><div id="chart-radar" class="chart"></div></div>
+        <div class="match-col"><h3>🏆 最该投的 Top 榜</h3><div id="match-top"></div></div>
+      </div>
+      <div class="gaps"><h3>👾 挡路的「板栗仔」——最该补的能力</h3><div id="gap-list"></div></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="flag">🚩</div>
+  <div class="castle">🏰</div>
+  <p class="pixel-font">THANK YOU! 数据来自 20+ 家公司公开招聘信息 · 仅供学习</p>
+  <p>AI PM Career Copilot — a portfolio by Ewen</p>
+</footer>
+
+<div class="ground"></div>
+<script src="/app.js"></script>
+</body>
+</html>

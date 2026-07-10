@@ -1,0 +1,15 @@
+# 密钥,绝不提交
+.deepseek_key
+.feishu_webhook
+
+# 依赖
+node_modules/
+
+# 采集/抽取产物(可由脚本重新生成,体积大)
+data/raw/
+data/all_jds.jsonl
+data/skills_cache.jsonl
+data/outputs/
+
+# 候选人真实背景资料(含真实姓名/公司,不公开)
+data/candidate.md
